@@ -22,4 +22,5 @@ Cross-validation accuracy: 52.52%
 Public leaderboard accuracy: 50.98%
 
 Official benchmark accuracy: 50.79%
+
 [View project](./QRT-Allocation-Prediction/)
