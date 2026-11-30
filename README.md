@@ -10,3 +10,16 @@ Do options-market signals contain information about next-day SPY returns?
 **Signals:** ATM IV, change in IV, put/call volume ratio, volatility skew
 
 [View project](./SPY_Options_Return_Prediction/)
+
+### QRT Allocation Return Direction Prediction
+
+Investigates next-day return direction predictability across 278 financial allocations using hierarchical empirical Bayes modeling, leakage-aware target encoding, cross-sectional feature engineering, and gradient-boosted decision trees.
+
+**Methods** Feature engineering, Logistic Regression, LightGBM
+
+Cross-validation accuracy: 52.52%
+
+Public leaderboard accuracy: 50.98%
+
+Official benchmark accuracy: 50.79%
+[View project](./QRT-Allocation-Prediction/)
